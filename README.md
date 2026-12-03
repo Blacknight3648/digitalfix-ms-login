@@ -45,7 +45,7 @@ El microservicio se parametriza mediante variables de entorno en [`src/main/reso
 | Variable | Descripción | Ejemplo Local / Docker |
 |---|---|---|
 | `PORT` | Puerto HTTP donde escucha el microservicio | `8081` |
-| `SPRING_DATASOURCE_URL` | URL JDBC de Oracle Autonomous con ruta a la carpeta del Wallet | `jdbc:oracle:thin:@clx44joct2djmlz9_high?TNS_ADMIN=/app/wallet` |
+| `SPRING_DATASOURCE_URL` | URL JDBC de Oracle Autonomous con ruta a la carpeta del Wallet | `jdbc:oracle:thin:@clx44joct2djmlz9_tp?TNS_ADMIN=/app/wallet` |
 | `SPRING_DATASOURCE_USERNAME` | Usuario administrador de la base de datos | `ADMIN` |
 | `SPRING_DATASOURCE_PASSWORD` | Contraseña del usuario administrador en OCI | `TuPasswordSegura.` |
 | `AZURE_TENANT_ID` | Tenant ID del App Registration en Microsoft Entra ID | `3fb8463e-0e33-4b7d-adc1-2a47c707831e` |
@@ -68,7 +68,7 @@ cp .env.example .env
 Contenido del `.env`:
 ```env
 PORT=8081
-SPRING_DATASOURCE_URL=jdbc:oracle:thin:@clx44joct2djmlz9_high?TNS_ADMIN=/app/wallet
+SPRING_DATASOURCE_URL=jdbc:oracle:thin:@clx44joct2djmlz9_tp?TNS_ADMIN=/app/wallet
 SPRING_DATASOURCE_USERNAME=ADMIN
 SPRING_DATASOURCE_PASSWORD=TuPasswordDeAdmin
 AZURE_TENANT_ID=3fb8463e-0e33-4b7d-adc1-2a47c707831e
@@ -85,7 +85,7 @@ CORS_ALLOWED_ORIGINS=http://localhost:4200
 
 ```bash
 export PORT=8081
-export SPRING_DATASOURCE_URL="jdbc:oracle:thin:@clx44joct2djmlz9_high?TNS_ADMIN=C:/Users/GAMER/Desktop/DigitalFix/digitalfix-ms-login/src/main/resources/wallet"
+export SPRING_DATASOURCE_URL="jdbc:oracle:thin:@clx44joct2djmlz9_tp?TNS_ADMIN=C:/Users/GAMER/Desktop/DigitalFix/digitalfix-ms-login/src/main/resources/wallet"
 export SPRING_DATASOURCE_USERNAME=ADMIN
 export SPRING_DATASOURCE_PASSWORD=TuPassword
 export AZURE_TENANT_ID=<AZURE_TENANT_ID>

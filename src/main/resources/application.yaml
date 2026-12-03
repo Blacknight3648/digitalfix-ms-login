@@ -16,7 +16,7 @@ spring:
 
   # 1. Conexion a BD oracle con Wallet (OCI)
   datasource:
-    url: ${SPRING_DATASOURCE_URL:${DB_URL:jdbc:oracle:thin:@clx44joct2djmlz9_low?TNS_ADMIN=./wallet}}
+    url: ${SPRING_DATASOURCE_URL:${DB_URL:jdbc:oracle:thin:@clx44joct2djmlz9_tp?TNS_ADMIN=./wallet}}
     username: ${SPRING_DATASOURCE_USERNAME:${DB_USERNAME:ADMIN}}
     password: ${SPRING_DATASOURCE_PASSWORD:${DB_PASSWORD:GCAm7DF1520.}}
     driver-class-name: oracle.jdbc.OracleDriver
